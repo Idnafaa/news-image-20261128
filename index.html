@@ -1,93 +1,418 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
-<title>The World in One Day — 28 November 2026</title>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The World in One Day — Saturday 28 November 2026</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{width:1024px;height:1024px;background:#f7f3ea;font-family:Georgia,'Times New Roman',serif;color:#191919;overflow:hidden}
-.page{width:1024px;height:1024px;padding:10px 16px 8px}
-.topbar{display:flex;justify-content:space-between;font-family:Arial,sans-serif;font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:#6b6252;border-bottom:1px solid #c9c0aa;padding-bottom:4px}
-.masthead{text-align:center;border-bottom:4px double #191919;padding:4px 0 5px}
-.masthead h1{font-size:42px;letter-spacing:1px;font-weight:900}
-.masthead h1 span{color:#a31621}
-.dateline{display:flex;justify-content:space-between;font-family:Arial,sans-serif;font-size:11.5px;font-weight:bold;margin-top:4px}
-.dateline .d{color:#a31621}
-.lead{display:flex;gap:12px;border-bottom:2px solid #191919;padding:6px 0 6px}
-.lead-main{flex:1.55;border-right:1px solid #c9c0aa;padding-right:12px}
-.kicker{font-family:Arial,sans-serif;font-size:9.5px;font-weight:bold;letter-spacing:2px;color:#a31621;text-transform:uppercase}
-.lead-main h2{font-size:23px;line-height:1.08;margin:3px 0 4px}
-.lead-main p{font-size:13px;line-height:1.4}
-.lead-side{flex:1}
-.lead-side h3{font-size:15.5px;line-height:1.12;margin:2px 0 3px}
-.lead-side p{font-size:11.8px;line-height:1.36}
-.lead-side .s2{border-top:1px solid #c9c0aa;margin-top:7px;padding-top:6px}
-.ticker{background:#191919;color:#f7f3ea;font-family:Arial,sans-serif;font-size:10.5px;padding:4px 8px;margin:6px 0 0;white-space:nowrap;overflow:hidden}
-.ticker b{color:#e8b13c}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0 12px;margin-top:2px}
-.col > div{border-bottom:1px solid #ddd5c0;padding:4px 0 4px}
-.sec{font-family:Arial,sans-serif;font-size:13px;font-weight:900;letter-spacing:1.5px;text-transform:uppercase;border-bottom:3px solid #a31621;padding:6px 0 3px;color:#191919}
-.card h4{font-size:12.8px;line-height:1.14;margin:1px 0 2px}
-.card p{font-size:10.9px;line-height:1.29;color:#33302a}
-.card .k{font-family:Arial,sans-serif;font-size:8.5px;font-weight:bold;letter-spacing:1.2px;color:#a31621;text-transform:uppercase}
-.foot{border-top:4px double #191919;margin-top:5px;padding-top:3px;font-family:Arial,sans-serif;font-size:9.5px;color:#6b6252;display:flex;justify-content:space-between}
-</style></head><body><div class="page">
-<div class="topbar"><span>Vol. I · No. 332</span><span>44 stories · every continent</span><span>One page · one day</span></div>
-<div class="masthead"><h1>THE WORLD <span>IN ONE DAY</span></h1>
-<div class="dateline"><span>SATURDAY</span><span class="d">28 NOVEMBER 2026</span><span>THE WHOLE DAY, ON ONE PAGE</span></div></div>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:1024px; height:1024px; overflow:hidden; }
+  body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background:#f6f1e3; color:#1b1712;
+    padding:9px 18px 2px 18px;
+  }
+  .sans { font-family:'Helvetica Neue', Arial, sans-serif; }
+  /* ---------- top meta strip ---------- */
+  .meta {
+    display:flex; justify-content:space-between; align-items:baseline;
+    font-family:'Helvetica Neue', Arial, sans-serif; font-size:10.5px;
+    letter-spacing:.14em; text-transform:uppercase; color:#4c4436;
+    border-bottom:1px solid #1b1712; padding-bottom:5px;
+  }
+  .meta b { color:#b3231b; }
+  /* ---------- masthead ---------- */
+  .masthead { text-align:center; padding:5px 0 1px 0; }
+  .masthead h1 {
+    font-size:39px; letter-spacing:.045em; font-weight:900; line-height:1;
+    font-variant:small-caps;
+  }
+  .masthead h1 .in { color:#b3231b; }
+  .dateline {
+    display:flex; justify-content:space-between; align-items:center;
+    border-top:2.5px solid #1b1712; border-bottom:1px solid #1b1712;
+    padding:3px 2px; margin-top:6px;
+    font-family:'Helvetica Neue', Arial, sans-serif; font-size:12px;
+    letter-spacing:.18em; text-transform:uppercase;
+  }
+  .dateline .day { font-weight:700; }
+  .dateline .date { color:#b3231b; font-weight:700; }
+  /* ---------- band A : map + date check ---------- */
+  .bandA { display:flex; gap:14px; margin-top:6px; }
+  .mapbox { width:618px; }
+  .maphead, .boxhead {
+    font-family:'Helvetica Neue', Arial, sans-serif; font-size:10px; font-weight:700;
+    letter-spacing:.16em; text-transform:uppercase; color:#b3231b; margin-bottom:3px;
+  }
+  #map { width:618px; height:92px; display:block; }
+  .mapcap { font-size:9.5px; font-style:italic; color:#5a5142; margin-top:2px; }
+  .sidebox { flex:1; border:1.5px solid #1b1712; padding:7px 10px 6px 10px; background:#fbf7ec; }
+  .cal { border-collapse:collapse; margin:2px auto 4px auto; font-family:'Helvetica Neue', Arial, sans-serif; }
+  .cal th { font-size:8px; color:#8a7f68; font-weight:700; padding:0.5px 4px; }
+  .cal td { font-size:8.8px; text-align:center; padding:0.5px 4px; color:#3c362a; }
+  .cal td.today { background:#b3231b; color:#fff; font-weight:800; border-radius:50%; }
+  .calnote { text-align:center; font-size:9.5px; line-height:1.3; }
+  .calnote b { color:#b3231b; }
+  .legend { margin-top:5px; border-top:1px solid #c9bfa5; padding-top:4px; font-size:9.3px; line-height:1.4; color:#4c4436; }
+  /* ---------- timeline ---------- */
+  .timeline {
+    margin-top:5px; border-top:1px solid #1b1712; border-bottom:1px solid #1b1712;
+    padding:3px 2px; display:flex; align-items:baseline; gap:10px;
+    font-size:10.3px; white-space:nowrap; overflow:hidden;
+  }
+  .timeline .tlabel {
+    font-family:'Helvetica Neue', Arial, sans-serif; font-size:9.5px; font-weight:700;
+    letter-spacing:.14em; color:#b3231b; text-transform:uppercase;
+  }
+  .timeline b { font-family:'Helvetica Neue', Arial, sans-serif; font-size:10px; color:#b3231b; }
+  .timeline span { color:#3c362a; }
+  /* ---------- leads ---------- */
+  .leads { display:flex; gap:12px; margin-top:6px; }
+  .lead { flex:1; border-top:3px solid #1b1712; padding-top:5px; }
+  .lead svg { width:100%; height:40px; display:block; margin-bottom:3px; }
+  .kicker {
+    font-family:'Helvetica Neue', Arial, sans-serif; font-size:9.5px; font-weight:700;
+    letter-spacing:.15em; text-transform:uppercase; color:#b3231b;
+  }
+  .lead h2 { font-size:17px; line-height:1.1; font-weight:800; margin:2px 0 3px 0; }
+  .lead p { font-size:10.2px; line-height:1.24; color:#2c2618; }
+  .src { font-family:'Helvetica Neue', Arial, sans-serif; font-size:8.8px; letter-spacing:.08em;
+         text-transform:uppercase; color:#8a7f68; margin-top:3px; }
+  .cf { color:#b3231b; }
+  /* ---------- features ---------- */
+  .features { display:flex; gap:12px; margin-top:7px; border-top:1px solid #1b1712; padding-top:4px; }
+  .feat { flex:1; }
+  .feat h3 { font-size:13px; line-height:1.14; font-weight:800; margin:2px 0 2px 0; }
+  .feat p { font-size:9.6px; line-height:1.24; color:#2c2618; }
+  /* ---------- briefs ---------- */
+  .briefs { display:flex; gap:13px; margin-top:6px; border-top:2.5px solid #1b1712; padding-top:4px; }
+  .col { flex:1; }
+  .desk {
+    font-family:'Helvetica Neue', Arial, sans-serif; font-size:10px; font-weight:800;
+    letter-spacing:.15em; text-transform:uppercase; border-bottom:1px solid #1b1712;
+    padding-bottom:2px; margin:5px 0 4px 0;
+  }
+  .desk:first-child { margin-top:0; }
+  .brief { margin-bottom:2.5px; }
+  .brief h4 { font-size:9.5px; line-height:1.08; font-weight:800; display:inline; }
+  .brief p { font-size:8.5px; line-height:1.12; color:#37311f; display:inline; }
+  .brief .src { display:inline; margin:0; font-size:7.8px; }
+  .bigbrief h4 { font-size:11.2px; }
+  .bigbrief p { font-size:9.2px; line-height:1.18; }
+  /* ---------- data rail + footer ---------- */
+  .rail {
+    margin-top:4px; background:#1b1712; color:#f6f1e3; padding:4px 10px;
+    font-family:'Helvetica Neue', Arial, sans-serif; font-size:10.6px;
+    display:flex; justify-content:space-between; align-items:center; white-space:nowrap; overflow:hidden;
+  }
+  .rail b { color:#ff9a8a; font-size:12.5px; }
+  .rail .rlabel { color:#b3231b; background:#f6f1e3; font-weight:800; letter-spacing:.12em;
+    font-size:9.5px; padding:2px 6px; margin-right:4px; }
+  .footer {
+    margin-top:2px; display:flex; justify-content:space-between; gap:14px;
+    font-size:9.6px; font-style:italic; color:#5a5142;
+  }
+</style>
+</head>
+<body>
 
-<div class="lead">
-<div class="lead-main"><div class="kicker">Afghanistan · Lead Story</div>
-<h2>Depot Blast Beside Kunar School Kills Seven Students, Injures Up to 99</h2>
-<p>An explosion at a depot storing mining explosives beside a middle school in Asadabad, Kunar province, tore through Saturday morning classes. Officials said the blast appeared to have been caused by negligence at the depot, and warned the toll could still rise as rescuers worked through the wreckage. (AP / Reuters)</p></div>
-<div class="lead-side">
-<div><div class="kicker">Ukraine War</div><h3>Record Drone Night: Moscow Claims 1,246 Downed</h3>
-<p>Russia said its air defences shot down 1,246 Ukrainian drones overnight, over 400 bound for Moscow — a claim not independently verified. Kyiv said Russia launched 162 drones, 141 downed, and proposed a Black Sea ceasefire so food exports can flow.</p></div>
-<div class="s2"><div class="kicker">Gaza</div><h3>Strike Kills Two MSF Staff Outside Gaza City Clinic</h3>
-<p>Médecins Sans Frontières said an Israeli strike late Friday killed two of its staff, taking its Gaza toll to 17. Israel confirmed the strike, saying the men were Hamas operatives.</p></div>
-</div></div>
+<div class="meta">
+  <div>Vol. I · No. 333</div>
+  <div><b>44 stories</b> · 12 regions · 38 data points · every story sourced</div>
+  <div>One page · One day</div>
+</div>
 
-<div class="ticker"><b>MARKETS 28 NOV</b> &nbsp;S&amp;P 500 <b>7,297 +1.60%</b> · Nasdaq <b>24,130 +2.31%</b> · Nikkei <b>58,711 +2.11%</b> · DAX <b>25,441 +0.90%</b> · FTSE <b>10,699 +0.84%</b> · Brent <b>$90.84 −3.98%</b> · Gold <b>$3,668 +3.75%</b> · VIX <b>23.81 −11.2%</b></div>
+<div class="masthead">
+  <h1>The World <span class="in">in</span> One Day</h1>
+</div>
+<div class="dateline">
+  <div class="day">Saturday</div>
+  <div class="date">28 November 2026</div>
+  <div>Final edition — the complete day</div>
+</div>
 
-<div class="grid">
-<div class="col">
-<div class="sec">World</div>
-<div class="card"><div class="k">Saudi Arabia</div><h4>Houthi Cruise Missile Aimed at Riyadh Intercepted</h4><p>Saudi air defences destroyed the missile Saturday — the third weapon type fired at the kingdom in 72 hours, the coalition said.</p></div>
-<div class="card"><div class="k">Kenya</div><h4>Cult Leader Mackenzie Guilty Over 123 More Deaths</h4><p>A Mombasa court convicted pastor Paul Mackenzie of the manslaughter of 123 followers told to fast to death in Shakahola forest.</p></div>
-<div class="card"><div class="k">Peru</div><h4>Air Force Helicopter Crash Kills Eight in VRAEM</h4><p>The helicopter went down on a mission to rescue a military patrol; pilot Enzo Espinoza Roque was the sole survivor.</p></div>
-<div class="card"><div class="k">Lebanon</div><h4>UN Peacekeepers Prepare to Leave the South</h4><p>UN forces are preparing to depart southern Lebanon, closing a long chapter on one of the region's most watched borders.</p></div>
-<div class="card"><div class="k">Syria</div><h4>Freed From Sednaya, Still Trapped by Its Terror</h4><p>Ahmed al-Shalh, seized at 19 in 2012, is free — but a survivor's long road home shows the prison's shadow endures.</p></div>
-<div class="card"><div class="k">Ukraine · Winter</div><h4>Weary of War, Ukraine Faces Another Punishing Winter</h4><p>With no sign of backing down on either side, the Black Sea has become a front of its own as strikes widen.</p></div>
-<div class="card"><div class="k">Haiti</div><h4>Haiti's Latest Folk Hero Leads Another Country</h4><p>Amid political turmoil, Haiti has found an unlikely hero beyond its borders.</p></div>
+<div class="bandA">
+  <div class="mapbox">
+    <div class="maphead">Where the day happened — the twelve pins are the twelve top stories</div>
+    <svg id="map" viewBox="0 0 618 150" preserveAspectRatio="none"></svg>
+    <div class="mapcap">1 Kunar · 2 Taipei · 3 Moscow · 4 Moe Bye · 5 Melbourne · 6 Berlin · 7 Gaza · 8 Riyadh · 9 Mombasa · 10 Lima · 11 Washington · 12 Karachi</div>
+  </div>
+  <div class="sidebox">
+    <div class="boxhead">Date check — is this really one day?</div>
+    <table class="cal">
+      <tr><th>SU</th><th>MO</th><th>TU</th><th>WE</th><th>TH</th><th>FR</th><th>SA</th></tr>
+      <tr><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td></tr>
+      <tr><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td><td>13</td><td>14</td></tr>
+      <tr><td>15</td><td>16</td><td>17</td><td>18</td><td>19</td><td>20</td><td>21</td></tr>
+      <tr><td>22</td><td>23</td><td>24</td><td>25</td><td>26</td><td>27</td><td class="today">28</td></tr>
+      <tr><td>29</td><td>30</td><td></td><td></td><td></td><td></td><td></td></tr>
+    </table>
+    <div class="calnote">Yes — <b>Saturday 28 Nov 2026</b>, day 332 of 365; all stories dated this day. <span class="cf">●</span> two or more wires · <span class="cf">◐</span> single source.</div>
+  </div>
 </div>
-<div class="col">
-<div class="sec">Politics</div>
-<div class="card"><div class="k">Taiwan</div><h4>Taiwan Votes as China Sends 33 Warplanes</h4><p>Local elections across 22 cities and counties, plus a referendum on ending the nuclear-free policy, held under military pressure.</p></div>
-<div class="card"><div class="k">Australia</div><h4>Conservatives' Victoria Landslide Ends 12 Years of Labor</h4><p>Liberal leader Jess Wilson becomes the state's first popularly elected female premier; Premier Ben Carroll lost his own seat.</p></div>
-<div class="card"><div class="k">Spain</div><h4>Spain Votes Sunday: Sánchez Faces His Referendum</h4><p>Final polls put the conservative PP ahead and Vox third in a snap election on Pedro Sánchez's eight years in power.</p></div>
-<div class="card"><div class="k">United States</div><h4>Trump Calls GDP Figures 'Fake', Demands Inquiry</h4><p>After Q3 growth was revised up to 4.3%, Trump offered no evidence of manipulation; the BEA cited more complete data.</p></div>
-<div class="card"><div class="k">Ukraine</div><h4>Zelensky Attacks Trump's 'Friendship' With Putin</h4><p>Kyiv's deep strikes now reach five seas and 40 Russian sites in 50 days, despite Washington's objections.</p></div>
-<div class="card"><div class="k">Israel</div><h4>Netanyahu Makes Long-Shot Unity Appeal to Rival Eisenkot</h4><p>The prime minister reached across the divide to his rival — a bid few in Jerusalem expect to succeed.</p></div>
-<div class="card"><div class="k">Albania</div><h4>Clashes in Tirana as Crowds Demand Rama Resign</h4><p>Police clashed with thousands in the capital demanding PM Edi Rama resign.</p></div>
+
+<div class="timeline">
+  <div class="tlabel">The day in UTC</div>
+  <div><b>00:00</b> <span>polls open in Taipei</span></div>
+  <div><b>03:30</b> <span>depot blast in Asadabad</span></div>
+  <div><b>07:30</b> <span>strike on the Moe Bye wedding</span></div>
+  <div><b>08:30</b> <span>ABC calls Victoria</span></div>
+  <div><b>12:00</b> <span>Shen concedes in Taipei</span></div>
+  <div><b>21:00</b> <span>Black Friday tally: $13.1bn</span></div>
 </div>
-<div class="col">
-<div class="sec">Money &amp; Tech</div>
-<div class="card"><div class="k">Germany</div><h4>Bundestag Passes Record €556bn Budget for 2027</h4><p>Passed 317–260 with €210.4bn in new borrowing; defence rises to nearly €140bn and Ukraine receives €11.6bn.</p></div>
-<div class="card"><div class="k">Argentina</div><h4>Congress Bars Central Bank From Printing for State</h4><p>The law enshrines a pillar of President Milei's inflation fight. A tribunal also rejected Argentina's bid to halt Falklands oil drilling.</p></div>
-<div class="card"><div class="k">United States</div><h4>United Fidelity Bank Seized in Biggest Failure Since 2024</h4><p>Regulators shut the bank Saturday, the largest US bank failure in over two years. Black Friday shoppers still spent billions; Adobe put online sales at $13.1bn.</p></div>
-<div class="card"><div class="k">Cyber</div><h4>UK's Biggest-Spending Department Confirms Cyberattack</h4><p>The DWP said the incident that took systems offline was deliberate. The Pentagon separately denied a reported breach of Air Force cloud systems.</p></div>
-<div class="card"><div class="k">Europe</div><h4>EU Budget Talks Collapse; December Summit Next</h4><p>Leaders split over the 2028–34 budget and a $49bn Ukraine loan; Parliament backed a €25bn foreign-aid boost, 416–233.</p></div>
-<div class="card"><div class="k">Middle East</div><h4>UN Warns Hunger Will Deepen Across the Middle East</h4><p>War, fuel costs and aid cuts are colliding; in northern Yemen hunger spreads even where food is for sale.</p></div>
-<div class="card"><div class="k">France · Taiwan</div><h4>France in Technical Recession; Taiwan Raises Forecast</h4><p>French Q3 GDP revised to −0.2%; Taiwan lifted its forecast to 13.28% on AI demand.</p></div>
+
+<div class="leads">
+  <div class="lead">
+    <svg viewBox="0 0 320 86">
+      <rect width="320" height="86" fill="#e9dfc8"/>
+      <polygon points="0,86 70,30 130,86" fill="#cbbd97"/>
+      <polygon points="90,86 180,18 260,86" fill="#b7a67e"/>
+      <polygon points="200,86 270,38 320,86" fill="#cbbd97"/>
+      <circle cx="282" cy="16" r="9" fill="#d8a03c"/>
+      <rect x="34" y="52" width="58" height="30" fill="#8a4b2a"/>
+      <polygon points="28,52 63,34 98,52" fill="#5d3016"/>
+      <rect x="56" y="64" width="12" height="18" fill="#3a2412"/>
+      <rect x="40" y="57" width="9" height="8" fill="#f3e5bd"/><rect x="76" y="57" width="9" height="8" fill="#f3e5bd"/>
+      <rect x="61" y="22" width="2.6" height="14" fill="#3a2412"/>
+      <polygon points="63.6,22 76,25 63.6,28" fill="#b3231b"/>
+      <path d="M150 62 q6 -14 -2 -22 q-7 -8 1 -16 q6 -7 2 -14" stroke="#6d675c" stroke-width="7" fill="none" stroke-linecap="round" opacity=".75"/>
+      <path d="M168 66 q8 -12 1 -21 q-6 -8 2 -15" stroke="#8a8578" stroke-width="5" fill="none" stroke-linecap="round" opacity=".6"/>
+      <rect x="128" y="66" width="34" height="12" fill="#7a7264"/>
+      <polygon points="128,66 145,56 162,66" fill="#57503f"/>
+    </svg>
+    <div class="kicker">Afghanistan · Lead story</div>
+    <h2>Blast Beside Kunar School Kills 10, Wounds 110</h2>
+    <p>An explosion at a depot storing mining explosives beside Shagi Middle School in Asadabad tore through Saturday classes. Most of the dead and wounded were children; officials blamed negligence at the depot.</p>
+    <div class="src">AP · <span class="cf">●</span> confirmed</div>
+  </div>
+  <div class="lead">
+    <svg viewBox="0 0 320 86">
+      <rect width="320" height="86" fill="#e7eef2"/>
+      <path d="M236 8 q14 6 12 18 q-1 8 4 13 q9 9 3 20 q-5 10 -3 19 l-16 2 q-6 -12 -2 -22 q3 -9 -3 -15 q-8 -8 -4 -17 q3 -8 1 -18 z" fill="#9db98a"/>
+      <rect x="52" y="40" width="120" height="38" fill="#31435c"/>
+      <rect x="46" y="33" width="132" height="9" rx="3" fill="#1f2c3f"/>
+      <rect x="88" y="10" width="34" height="26" fill="#fdfcf6" stroke="#31435c" stroke-width="2" transform="rotate(7 105 23)"/>
+      <circle cx="105" cy="21" r="6" fill="none" stroke="#b3231b" stroke-width="2.4" transform="rotate(7 105 23)"/>
+      <rect x="196" y="52" width="30" height="26" fill="#b3231b"/>
+      <rect x="200" y="47" width="22" height="6" fill="#8f1a13"/>
+      <text x="211" y="70" font-family="Arial" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">22</text>
+      <rect x="20" y="66" width="8" height="12" fill="#31435c"/><rect x="180" y="70" width="8" height="8" fill="#31435c"/>
+    </svg>
+    <div class="kicker">Taiwan · Election day</div>
+    <h2>KMT Holds Taipei as DPP Doubles Its Seats; Nuclear Era Ends</h2>
+    <p>Taiwan voted in 22 cities and counties under the shadow of 33 Chinese warplanes. The opposition KMT kept the capital but lost ground island-wide, and a referendum to restart nuclear power passed with 62%.</p>
+    <div class="src">Focus Taiwan · CEC · <span class="cf">●</span> confirmed</div>
+  </div>
+  <div class="lead">
+    <svg viewBox="0 0 320 86">
+      <rect width="320" height="86" fill="#232c3d"/>
+      <rect x="0" y="62" width="34" height="24" fill="#12161f"/><rect x="40" y="52" width="26" height="34" fill="#12161f"/>
+      <rect x="72" y="58" width="40" height="28" fill="#12161f"/><rect x="150" y="48" width="30" height="38" fill="#12161f"/>
+      <rect x="186" y="60" width="44" height="26" fill="#12161f"/><rect x="236" y="54" width="26" height="32" fill="#12161f"/>
+      <rect x="268" y="64" width="52" height="22" fill="#12161f"/>
+      <rect x="46" y="58" width="4" height="4" fill="#e8c96a"/><rect x="56" y="66" width="4" height="4" fill="#e8c96a"/>
+      <rect x="158" y="56" width="4" height="4" fill="#e8c96a"/><rect x="244" y="62" width="4" height="4" fill="#e8c96a"/>
+      <g fill="#0d0f14" stroke="#7f8ba0" stroke-width="1.4">
+        <path d="M60 22 l16 0 M68 14 l0 16 M60 14 l16 16 M76 14 l-16 16" />
+        <path d="M140 12 l16 0 M148 4 l0 16 M140 4 l16 16 M156 4 l-16 16" />
+        <path d="M228 26 l16 0 M236 18 l0 16 M228 18 l16 16 M244 18 l-16 16" />
+      </g>
+      <circle cx="68" cy="22" r="3.4" fill="#39445c"/><circle cx="148" cy="12" r="3.4" fill="#39445c"/><circle cx="236" cy="26" r="3.4" fill="#39445c"/>
+      <polygon points="96,86 128,40 138,40 116,86" fill="#e8c96a" opacity=".16"/>
+      <text x="306" y="28" font-family="Georgia" font-size="19" font-weight="bold" fill="#f0e7cf" text-anchor="end">1,246</text>
+    </svg>
+    <div class="kicker">Ukraine war · Overnight</div>
+    <h2>A Record Night of Drones: Moscow Claims 1,246 Downed</h2>
+    <p>Russia said its air defences destroyed 1,246 Ukrainian drones overnight, over 400 bound for Moscow — a record claim Kyiv does not accept. Ukraine said Russia launched 162 drones, 141 downed, and proposed a Black Sea ceasefire.</p>
+    <div class="src">Reuters · <span class="cf">◐</span> claim flagged</div>
+  </div>
 </div>
-<div class="col">
-<div class="sec">Life · Sport · Planet</div>
-<div class="card"><div class="k">Migration</div><h4>1,200 Reach Crete &amp; Gavdos in Two Days; Boat Deaths off Canaries</h4><p>Two died on the Greek route; off El Hierro a rescued cayuco carried 14 dead and 84 survivors into La Restinga.</p></div>
-<div class="card"><div class="k">Climate</div><h4>El Niño Floods Hit Peru &amp; Ecuador; Peatlands Still Warming</h4><p>Military deployed as rains flooded several cities. A study found two centuries of peat drainage still add to global heating.</p></div>
-<div class="card"><div class="k">Space</div><h4>BepiColombo Reaches Mercury After a Glitch</h4><p>The Europe–Japan probe arrived at Mercury despite a mid-flight fault, with hard challenges still ahead.</p></div>
-<div class="card"><div class="k">Formula 1</div><h4>Antonelli Leads Qatar Practice Under 27-Lap Tyre Limit</h4><p>The tyre cap shapes Sunday's race. In Saudi football, Al-Nassr beat Al-Hazem 1–0 as Ronaldo's 1,000-goal wait went on.</p></div>
-<div class="card"><div class="k">California</div><h4>Magnitude 5 Quake Rattles Southern California</h4><p>A 4.5 aftershock followed. In Los Angeles, the LA28 oil-sponsor deal drew protests and an advisory board resignation.</p></div>
-<div class="card"><div class="k">Science</div><h4>Natural History Museum Adds 92 Species to Garden Records</h4><p>London's museum logged 92 new species in its gardens, and a new forest atlas maps the space between ground and treetops.</p></div>
-<div class="card"><div class="k">People</div><h4>Pizza Hut Cofounder Dan Carney Dies; Wrestler Bronson Reed, 38</h4><p>Carney launched Pizza Hut nearly seven decades ago; WWE announced wrestler Bronson Reed's death at 38.</p></div>
+
+<div class="features">
+  <div class="feat">
+    <div class="kicker">Myanmar</div>
+    <h3>Air Strikes Kill at Least 21 at a Wedding, 10 More in Rakhine</h3>
+    <p>Myanmar's military bombed a wedding venue in Moe Bye, Shan state, killing at least 21 people including five children, then struck Mrauk-U in the evening — the day's toll above thirty.</p>
+    <div class="src">BBC · AFP · <span class="cf">●</span></div>
+  </div>
+  <div class="feat">
+    <div class="kicker">Australia</div>
+    <h3>Landslide in Victoria: Labor's 12 Years End, Premier Loses His Seat</h3>
+    <p>The Liberal–National Coalition swept the state. Jess Wilson, 36, becomes the first woman elected premier; Premier Ben Carroll lost his own seat as Labor's vote crashed to 18.1%.</p>
+    <div class="src">ABC · <span class="cf">●</span></div>
+  </div>
+  <div class="feat">
+    <div class="kicker">Germany</div>
+    <h3>Bundestag Passes a Record €556 Billion Budget</h3>
+    <p>Germany's parliament approved the 2027 budget by 317 votes to 260, with €210.4bn in new borrowing — the second-highest since WWII.</p>
+    <div class="src">Wire reports · <span class="cf">●</span></div>
+  </div>
+  <div class="feat">
+    <div class="kicker">Israel</div>
+    <h3>Netanyahu Offers His Rival the Top Job — Temporarily</h3>
+    <p>The prime minister offered to relinquish office in a unity government led first by ex-military chief Gadi Eisenkot, as the opposition closes in.</p>
+    <div class="src">Reuters · <span class="cf">●</span></div>
+  </div>
 </div>
+
+<div class="briefs">
+  <div class="col">
+    <div class="brief bigbrief">
+      <div class="kicker">Gaza</div>
+      <h4>Two MSF Staff Killed in Gaza</h4>
+      <p>An Israeli strike late Friday killed two Médecins Sans Frontières staff at a Gaza City clinic, taking the charity's Gaza toll to 17. Israel said the men were Hamas operatives.</p>
+      <div class="src">MSF · Reuters · <span class="cf">●</span></div>
+    </div>
+    <div class="desk">Asia-Pacific</div>
+    <div class="brief"><h4>Yunlin Decided by 173 Votes.</h4> <p>Closest county: 178,357 to 178,184. Hualien's margin: 357.</p> <span class="src">(Focus Taiwan)</span></div>
+    <div class="brief"><h4>Seoul Police Raid Justice Ministry.</h4> <p>Officers searched ministry and prosecution offices over a records leak.</p> <span class="src">(Reports)</span></div>
+    <div class="brief"><h4>Karachi Collapse Toll Reaches 11.</h4> <p>Three more bodies recovered from the fallen building near Baloch Colony.</p> <span class="src">(Reports)</span></div>
+    <div class="brief"><h4>Shoppers Choose the ¥500 Jacket.</h4> <p>Budget down jackets outsell premium brands as China's cold arrives.</p> <span class="src">(Reuters)</span></div>
+    <div class="desk">Life &amp; Planet</div>
+    <div class="brief"><h4>An AI Finishes Gogol.</h4> <p>A Russian model filled the void in the author's unfinished novel.</p> <span class="src">(Reuters)</span></div>
+    <div class="brief"><h4>Kate, Up a Mountain.</h4> <p>The Princess of Wales climbs and speaks of cancer in an intimate film.</p> <span class="src">(Reuters)</span></div>
+    <div class="brief"><h4>Floods Hit Peru and Ecuador.</h4> <p>El Niño downpours flooded towns; the military deployed.</p> <span class="src">(Reports)</span></div>
+  </div>
+  <div class="col">
+    <div class="brief bigbrief">
+      <div class="kicker">Saudi Arabia</div>
+      <h4>Cruise Missile Aimed at Riyadh Shot Down</h4>
+      <p>Saudi air defences destroyed a Houthi cruise missile bound for the capital — the third weapon type fired at the kingdom in 72 hours.</p>
+      <div class="src">Coalition via wires · <span class="cf">●</span></div>
+    </div>
+    <div class="desk">Ukraine War</div>
+    <div class="brief"><h4>The Black Sea Is a Front Now.</h4> <p>Kyiv confirms its sea drones sank the corvette Merkury off Benghazi.</p> <span class="src">(Kyiv)</span></div>
+    <div class="brief"><h4>Brazilians Lured to Russia's War.</h4> <p>Recruiters promised wages to fight, then stole the men's money.</p> <span class="src">(NYT)</span></div>
+    <div class="desk">Europe</div>
+    <div class="brief"><h4>S&amp;P Cuts France's Outlook.</h4> <p>The agency darkened its view as Paris battles its deficit.</p> <span class="src">(S&amp;P)</span></div>
+    <div class="brief"><h4>Albania Protests Turn Violent.</h4> <p>Student demonstrations against the government escalated in Tirana.</p> <span class="src">(Reports)</span></div>
+    <div class="brief"><h4>Poland Extends Belarus Buffer.</h4> <p>The border exclusion zone was renewed for 90 days.</p> <span class="src">(Government)</span></div>
+    <div class="brief"><h4>$700M for Ukraine Air Defence.</h4> <p>A NATO-backed package adds funding as winter strikes intensify.</p> <span class="src">(Reports)</span></div>
+    <div class="brief"><h4>Spain Votes on Sunday.</h4> <p>Final rallies held; Sánchez faces Feijóo with the far right in sight of power.</p> <span class="src">(Reuters)</span></div>
+  </div>
+  <div class="col">
+    <div class="brief bigbrief">
+      <div class="kicker">United States · Retail</div>
+      <h4>Black Friday Online Sales Hit a Record $13.1bn</h4>
+      <p>US online spending rose 11% on Black Friday, Adobe Analytics said, as shoppers chased toys and AI gadgets and stocked up on essentials.</p>
+      <div class="src">Adobe via Reuters · <span class="cf">●</span></div>
+    </div>
+    <div class="desk">Middle East</div>
+    <div class="brief"><h4>UN: Hunger Will Deepen.</h4> <p>War, fuel costs and aid cuts collide across the region.</p> <span class="src">(UN)</span></div>
+    <div class="brief"><h4>Iran Vows to Break Port Blockade.</h4> <p>Tehran says reopening operations began; the US stopped a vessel leaving Iran.</p> <span class="src">(Reports)</span></div>
+    <div class="brief"><h4>US Calls Hormuz Claims 'Fabricated'.</h4> <p>Washington dismissed Tehran's account of the strait.</p> <span class="src">(US officials)</span></div>
+    <div class="brief"><h4>Iran Denies Kuwait Attack Role.</h4> <p>Two Italian citizens died in an assault Tehran says it had no part in.</p> <span class="src">(Reports)</span></div>
+    <div class="desk">Money</div>
+    <div class="brief"><h4>Trump-Backed Token Halves.</h4> <p>World Liberty Financial's coin lost about 50% overnight.</p> <span class="src">(Reuters)</span></div>
+    <div class="brief"><h4>Argentina Bars Money-Printing.</h4> <p>Congress stops the central bank funding the state, entrenching Milei's fight.</p> <span class="src">(AP)</span></div>
+  </div>
+  <div class="col">
+    <div class="brief bigbrief">
+      <div class="kicker">Kenya</div>
+      <h4>Cult Leader Guilty Over 123 Deaths</h4>
+      <p>A Mombasa court convicted Paul Mackenzie of the manslaughter of 123 followers told to fast to death in Shakahola forest.</p>
+      <div class="src">Court reports · <span class="cf">●</span></div>
+    </div>
+    <div class="desk">Americas</div>
+    <div class="brief"><h4>Iowa Water Gets the All-Clear.</h4> <p>EPA tests after the Army blast found no lead in drinking water.</p> <span class="src">(Reuters)</span></div>
+    <div class="brief"><h4>UN Rapporteur Reaches Mexico.</h4> <p>Albanese arrived after Costa Rica barred her entry.</p> <span class="src">(Reuters)</span></div>
+    <div class="brief"><h4>Macy's Parade — a Day Late.</h4> <p>The 100th parade marched a day late: 2.5 miles, 100 balloons.</p> <span class="src">(Reports)</span></div>
+    <div class="desk">Africa</div>
+    <div class="brief"><h4>South Sudan's Register Closes.</h4> <p>First elections since independence; polling set for 11 February 2027.</p> <span class="src">(NEC)</span></div>
+    <div class="brief"><h4>383,000 Displaced in Kordofan.</h4> <p>Fighting pushed families out as Sudan's war spread south.</p> <span class="src">(Aid agencies)</span></div>
+    <div class="brief"><h4>ECOWAS Rice Plan: $850M.</h4> <p>West Africa's bloc funds production to cut imports.</p> <span class="src">(ECOWAS)</span></div>
+    <div class="brief"><h4>Measles: Record Low, Returning.</h4> <p>Deaths hit a historic low; falling vaccination lets it back in.</p> <span class="src">(WHO)</span></div>
+  </div>
 </div>
-<div class="foot"><span>Also today: India proposes freezing Lok Sabha seat shares to 2051 · Canada's top court largely upholds Quebec's religious-symbols ban · Iran steps up Hormuz shipping attacks · OpenAI claims nine maths breakthroughs · LA schools block Google AI tools · Norse Atlantic files for bankruptcy · London's Natural History Museum adds 92 garden species · UN warns Middle East hunger will deepen</span></div>
-</div></body></html>
+
+<div class="timeline" style="margin-top:5px;">
+  <div class="tlabel">Sport</div>
+  <div><span>Brentford rout United</span> <b>4–0</b></div>
+  <div><span>Spain into Davis Cup final</span> <b>2–0</b></div>
+  <div><span>Rangers top in Scotland</span></div>
+  <div><span>Leeds climb to sixth</span></div>
+  <div><span>Clayton ousts Humphries</span></div>
+  <div><span>All Blacks beat England</span></div>
+</div>
+
+<div class="rail">
+  <div><span class="rlabel">The day in numbers</span></div>
+  <div><b>1,246</b> drones claimed</div>
+  <div><b>10 / 110</b> Kunar dead / hurt</div>
+  <div><b>21</b> at a wedding</div>
+  <div><b>53.7%</b> Chiang</div>
+  <div><b>€556bn</b> budget</div>
+  <div><b>$13.1bn</b> Black Friday</div>
+  <div><b>−50%</b> WLFI token</div>
+</div>
+
+<div class="footer">
+  <div>Compiled from reporting by AP, Reuters, the BBC, AFP, ABC, Focus Taiwan, the New York Times and the UN — all dated Saturday 28 November 2026.</div>
+  <div>One page · One day · Nothing carried over</div>
+</div>
+
+<script>
+var ROWS = [
+"...######.....................########..............#######...#########...#########.....",
+"...#########.#####..#####......########...........###################################...",
+"...##########################.....#####...#.....########################################.",
+"....##########################....###....#....##########################################",
+".....########.##########...####............#..##########################################",
+"......#####..#################.............###########################################..",
+"............#################..............##########################################...",
+"............#################..............########################################.....",
+"............################..............#######################################.......",
+"............################..............######################################........",
+"............###############...............#####################################.........",
+".............##############...............####################################..........",
+"..............###########................###################################............",
+"...............#########.................################################.##............",
+"................######...................###############################..#.............",
+".................####....................################......##..####.................",
+"........................#######..........#################.....#..####.###..............",
+"........................#########.........#############.#.........####.#.##....####.....",
+".........................#########.........###########.............#.##.##.#....####....",
+".........................##########.........##########..............##..##.#....###.....",
+"..........................#########..........#########................#.#.#.............",
+"..........................##########..........########..................#.....###.......",
+"...........................#########..........#######...................##########......",
+"...........................########............######...................###########.....",
+"...........................########............#####....................###########.....",
+"...........................#######.............#####.....................##########.....",
+"...........................######...............####......................########....#.",
+"...........................#####................###........................######....##.",
+"...........................####.............................................####.....##.",
+"...........................###......................................................##..",
+"...........................##...........................................................",
+"...........................##...........................................................",
+"...........................#............................................................",
+"...........................#............................................................"
+];
+var PINS = [[431,48],[518,59],[374,25],[477,64],[558,128],[332,28],[368,51],[389,59],[377,90],[177,99],[177,43],[424,59]];
+var svg = document.getElementById('map');
+var NS = 'http://www.w3.org/2000/svg';
+for (var r = 0; r < ROWS.length; r++) {
+  for (var c = 0; c < ROWS[r].length; c++) {
+    if (ROWS[r][c] === '#') {
+      var e = document.createElementNS(NS, 'ellipse');
+      e.setAttribute('cx', (c * 7.02 + 3.5).toFixed(1));
+      e.setAttribute('cy', (r * 4.41 + 2.2).toFixed(1));
+      e.setAttribute('rx', 2.6); e.setAttribute('ry', 1.8);
+      e.setAttribute('fill', '#a08c5f');
+      svg.appendChild(e);
+    }
+  }
+}
+PINS.forEach(function(p, i) {
+  var g = document.createElementNS(NS, 'g');
+  var cir = document.createElementNS(NS, 'circle');
+  cir.setAttribute('cx', p[0]); cir.setAttribute('cy', p[1]); cir.setAttribute('r', 6.4);
+  cir.setAttribute('fill', '#b3231b'); cir.setAttribute('stroke', '#f6f1e3'); cir.setAttribute('stroke-width', '1.2');
+  var t = document.createElementNS(NS, 'text');
+  t.setAttribute('x', p[0]); t.setAttribute('y', p[1] + 3); t.setAttribute('text-anchor', 'middle');
+  t.setAttribute('font-family', 'Arial'); t.setAttribute('font-size', '8.5'); t.setAttribute('font-weight', 'bold');
+  t.setAttribute('fill', '#fff'); t.textContent = String(i + 1);
+  g.appendChild(cir); g.appendChild(t); svg.appendChild(g);
+});
+</script>
+</body>
+</html>

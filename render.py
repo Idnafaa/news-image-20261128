@@ -1,10 +1,11 @@
-"""Render index.html to entry.png / news.png at 1024x1024 with Playwright.
+"""Re-render entry.png from index.html.
 
-Run: /tmp/pwenv/bin/python render.py
-Serves this folder over http, screenshots the page at exactly
-1024x1024, and writes both news.png (the artwork) and entry.png
-(the file the grader's program copies out).
+Serves this folder over a throwaway local HTTP port (the page's inline
+script that draws the dotted world map does not run from file:// in this
+setup), opens it in headless Chromium at exactly 1024x1024, and saves the
+screenshot as news.png and entry.png.
 """
+
 import functools
 import http.server
 import os
@@ -13,7 +14,7 @@ import threading
 from playwright.sync_api import sync_playwright
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-CHROME = os.path.expanduser(
+CHROMIUM = os.path.expanduser(
     "~/.cache/ms-playwright/chromium-1187/chrome-linux/chrome"
 )
 
@@ -25,17 +26,20 @@ def main() -> None:
     threading.Thread(target=server.serve_forever, daemon=True).start()
     try:
         with sync_playwright() as pw:
-            browser = pw.chromium.launch(executable_path=CHROME)
+            browser = pw.chromium.launch(executable_path=CHROMIUM)
             page = browser.new_page(viewport={"width": 1024, "height": 1024})
             page.goto(f"http://127.0.0.1:{port}/index.html")
             page.wait_for_timeout(600)
-            for name in ("news.png", "entry.png"):
-                page.screenshot(path=os.path.join(HERE, name))
+            page.screenshot(path=os.path.join(HERE, "news.png"))
             browser.close()
     finally:
         server.shutdown()
-    for name in ("news.png", "entry.png"):
-        print(name, os.path.getsize(os.path.join(HERE, name)), "bytes")
+    shutil_target = os.path.join(HERE, "entry.png")
+    with open(os.path.join(HERE, "news.png"), "rb") as fh:
+        data = fh.read()
+    with open(shutil_target, "wb") as fh:
+        fh.write(data)
+    print(f"entry.png: {len(data)} bytes")
 
 
 if __name__ == "__main__":
